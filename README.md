@@ -93,5 +93,17 @@
 1. Deploy the Express backend (`server/index.js`) on Render or Railway and note its HTTPS URL (e.g. `https://quicktatkal-api.onrender.com`).
 2. Deploy the Vite React frontend on **Vercel** or **Netlify**:
    - **Build Command:** `npm run build`
-   - **Publish / Output Directory:** `dist`
+   - **Publish / Output Directory:** `d
+   - ist`
    - **Environment Variable:** `VITE_API_BASE_URL=https://quicktatkal-api.onrender.com`
+
+
+### the website link is :
+https://irctcbookingtrain.netlify.app
+
+
+
+
+
+
+
